@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "868077445446",
+    "project_id": "fir-students-app-1425c",
+    "storage_bucket": "fir-students-app-1425c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:868077445446:android:03d3884c5b674e4e170547",
+        "android_client_info": {
+          "package_name": "com.example.firebase_students_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCXU6fJfgmwq4q_GleCNNYfdkD1YkOw_NA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
